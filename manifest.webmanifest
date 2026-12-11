@@ -1,0 +1,17 @@
+{
+  "name": "Montage Pro",
+  "short_name": "Montage Pro",
+  "description": "Montez vos vidéos depuis votre iPad ou votre ordinateur.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111214",
+  "theme_color": "#111214",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
